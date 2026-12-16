@@ -1,0 +1,7 @@
+.venv
+__pycache__
+.DS_Store
+*/process_uber_summary.parquey
+*.npy
+*.npz
+*.json
